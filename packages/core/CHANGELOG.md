@@ -2,7 +2,9 @@
 
 All notable changes to `@rageshpikalmunde/rp-image-editor` will be documented in this file.
 
-## [Unreleased]
+## [1.6.2] — 2026-12-23
+
+Patch release: a fix for server-side use of the React package. No API changes; the core and Angular packages only change version.
 
 ### Fixed
 - **The React package loads in Node as an ES module.** `import '@rageshpikalmunde/rp-image-editor-react'` failed with `ERR_MODULE_NOT_FOUND` when a server (SSR) loaded it without a bundler ([#3](https://github.com/rpragesh/image-editor/issues/3)).

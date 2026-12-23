@@ -463,7 +463,7 @@ Contributions are welcome! Please open an issue or submit a pull request on [Git
 
 ## Upgrading to 1.6.0
 
-> **1.6.1** is a patch on top of 1.6.0 (docs, npm metadata, and new callouts are ready for typing). If you're already on 1.6.0, `npm update` is all you need.
+> **1.6.1** and **1.6.2** are patches on top of 1.6.0. 1.6.1 updates docs and npm metadata, and makes new callouts ready for typing. 1.6.2 fixes the React package failing to import in Node (SSR without a bundler). If you're already on 1.6.x, `npm update` is all you need.
 
 1.6.0 is a minor release: a redesigned, accessible editor UI and a new multi-image editor. **Your existing code keeps working** (no config keys were removed or renamed), but the editor looks different and a few behaviours changed, so check the list below before upgrading.
 
