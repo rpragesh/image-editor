@@ -4,7 +4,7 @@
     "outDir": "./dist/types",
     "declaration": true,
     "emitDeclarationOnly": true,
-    "jsx": "react-jsx"
+    "jsx": "react"
   },
   "include": ["src/**/*.ts", "src/**/*.tsx"],
   "exclude": ["node_modules", "dist"]

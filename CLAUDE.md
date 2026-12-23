@@ -36,7 +36,9 @@ Smoke tests live in `tests/smoke/`; `ui.spec.ts` runs axe-core (WCAG 2.2 AA) on 
 
 CI (`.github/workflows/build.yml`) runs `build:all` + `npm test` on pushes to `main` and on PRs.
 
-Core's `build` also emits `dist/browser/rp-image-editor.min.js` (`scripts/build-browser.js`): the CDN/`<script>` IIFE published via the `unpkg`/`jsdelivr` fields. heic2any is not bundled there; a shim reads a page-level `window.heic2any`. `tests/smoke/browser-bundle.spec.ts` tests this file, so run `build:core` before `npm test`.
+Core's `build` also emits `dist/browser/rp-image-editor.min.js` (`scripts/build-browser.js`): the CDN/`<script>` IIFE published via the `unpkg`/`jsdelivr` fields. heic2any is not bundled there; a shim reads a page-level `window.heic2any`. `tests/smoke/browser-bundle.spec.ts` tests this file, so run `build:core` before `npm test`. `tests/smoke/node-import.spec.ts` loads the built core and React packages in plain Node (ESM and CJS), so it also needs `build:react`.
+
+The React package compiles JSX with the classic runtime (`"jsx": "react"`) on purpose: React 17 has no `exports` map, so an ES module importing `react/jsx-runtime` fails there in Node and webpack 5.
 
 `examples/` (react, angular, vanilla-cdn) are standalone StackBlitz projects that install the **published** packages; they are not workspaces. Bump their dependency versions with each release.
 

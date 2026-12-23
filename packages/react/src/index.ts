@@ -4,11 +4,11 @@
  */
 
 // Component
-export { RpImageEditorComponent } from './RpImageEditor';
-export type { RpImageEditorProps } from './RpImageEditor';
+export { RpImageEditorComponent } from './RpImageEditor.js';
+export type { RpImageEditorProps } from './RpImageEditor.js';
 
 // Hook
-export { useRpImageEditor } from './useRpImageEditor';
+export { useRpImageEditor } from './useRpImageEditor.js';
 
 // Re-export types from core
 export type {

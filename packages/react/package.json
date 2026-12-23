@@ -16,10 +16,11 @@
     "dist"
   ],
   "scripts": {
-    "build": "npm run build:esm && npm run build:cjs && npm run build:types",
+    "build": "npm run build:esm && npm run build:cjs && npm run build:types && npm run build:markers",
     "build:esm": "tsc -p tsconfig.esm.json",
     "build:cjs": "tsc -p tsconfig.cjs.json",
     "build:types": "tsc -p tsconfig.types.json",
+    "build:markers": "node scripts/write-module-types.js",
     "clean": "rm -rf dist"
   },
   "keywords": [
