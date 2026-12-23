@@ -1,6 +1,6 @@
 {
   "name": "@rageshpikalmunde/rp-image-editor-react",
-  "version": "1.6.1",
+  "version": "1.6.2",
   "description": "React image editor and annotation component (rp-image-editor): crop, rotate, draw, text, shapes, callouts, filters and multi-image editing. Accessible and mobile-ready.",
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
@@ -49,7 +49,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@rageshpikalmunde/rp-image-editor": "^1.6.1"
+    "@rageshpikalmunde/rp-image-editor": "^1.6.2"
   },
   "peerDependencies": {
     "react": ">=17.0.0",
